@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="A personal collection of web experiments exploring CSS, JavaScript and browser capabilities.">
+    <meta name="author" content="Krzysztof P. Gocek">
+
+    <title>Web Lab — Krzysztof P. Gocek</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <header>
+        <a class="page-name" href="./">Web Lab</a>
+
+        <nav aria-label="top navigation">
+            <a href="#experiments">Experiments</a>
+            <a href="https://github.com/kpgocek/web-lab">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Front-end Playground</h1>
+            <p>
+                Exploring ideas in CSS and JavaScript.
+            </p>
+        </section>
+
+        <section id="experiments" class="experiments">
+            <h2>Experiments</h2>
+
+            <div class="experiment-grid">
+                <article class="experiment-card">
+
+                    <div class="experiment-preview">
+                        <iframe src="./experiments/elegant-button-hover/index.html"
+                            title="Elegant Button Hover Animation" loading="lazy">
+                        </iframe>
+                    </div>
+
+                    <p class="experiment-number">#01</p>
+
+                    <div class="experiment-content">
+
+                        <div class="experiment-header">
+
+                            <h3>
+                                <span>#01</span>
+                                <a href="./experiments/elegant-button-hover/">
+                                    Elegant Button Hover Animation
+                                </a>
+                            </h3>
+
+                            <ul class="experiment-tags" aria-label="Technologies">
+                                <li>HTML</li>
+                                <li>CSS</li>
+                                <li>Animation</li>
+                                <li>Typography</li>
+                            </ul>
+
+                        </div>
+
+                        <p>
+                            A CSS-only hover effect using staggered
+                            character transitions, blur and opacity.
+                        </p>
+
+                        <div class="experiment-links">
+                            <a href="./experiments/elegant-button-hover/">
+                                Live demo
+                            </a>
+                            <a href="https://github.com/kpgocek/web-lab/tree/main/experiments/elegant-button-hover">
+                                Source
+                            </a>
+                            <a href="https://codepen.io/kpgocek/pen/BypPNBR">
+                                CodePen
+                            </a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>
+            An ongoing experiment by
+            <a href="https://kpgocek.dev">Krzysztof P. Gocek</a>.
+        </p>
+    </footer>
+</body>
+
+</html>
