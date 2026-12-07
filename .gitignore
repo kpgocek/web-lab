@@ -1,0 +1,7 @@
+# IDE
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
