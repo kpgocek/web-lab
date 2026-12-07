@@ -36,7 +36,7 @@ body {
 
     width: var(--page-width);
     min-height: 100vh;
-    margin-inline: var(--page-margin);
+    margin-inline: calc((100vw - var(--page-width)) / 2);
     margin-top: 1.5rem;
 }
 
@@ -130,15 +130,17 @@ h2 {
 }
 
 .experiment-number {
+    user-select: none;
     position: absolute;
-    top: 1.25rem;
-    right: 1.25rem;
+    top: 1.5rem;
+    right: 1.5rem;
     width: fit-content;
     font-size: 2.25rem;
     font-weight: 800;
     color: var(--off-white);
-    background: var(--black);
+    background: var(--shadow);
     padding: 0.25rem 0.5rem;
+    box-shadow: 0 0 0.5rem var(--shadow);
 }
 
 .experiment-preview::after {
@@ -162,17 +164,17 @@ h2 {
     flex-direction: row;
     align-items: center;
     justify-content: space-between;
-    padding-bottom: 0.5rem;
+    margin-top: 0.5rem;
 }
 
 h3 {
+
     font-size: 1.75rem;
     font-weight: 600;
 }
 
 h3 span {
     font-weight: 300;
-    margin-right: 0.125rem;
 }
 
 h3 a:hover {
@@ -188,6 +190,7 @@ ul {
 }
 
 ul>li {
+    user-select: none;
     font-size: 0.875rem;
     list-style: none;
     font-weight: 500;
